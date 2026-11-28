@@ -3,42 +3,97 @@
 
 # Light
 
-**Building things that work.**
+<p>
+  <b>Building things that work.</b>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-smashsus-181717?style=flat&logo=github)](https://github.com/smashsus)
-[![Profile Views](https://komarev.com/ghpvc/?username=smashsus&style=flat&color=grey)](https://github.com/smashsus)
+<p>
+  Software, experiments, systems and ideas.
+</p>
 
-</div>
-
----
-
-I build software, experiment with ideas, and try to understand how things work beneath the surface.
-
-Most of my work revolves around software, systems, automation, and projects that solve actual problems.
-
-### Projects
-
-| Project | Description |
-|---|---|
-| [AudioSentinel](https://github.com/smashsus/audiosentinel) | Detecting AI-generated audio using Shannon entropy features and Random Forest. |
-
-### GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=smashsus&show_icons=true&hide_border=true&theme=transparent" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smashsus&layout=compact&hide_border=true&theme=transparent" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=smashsus&theme=transparent&hide_border=true" width="65%" />
+<a href="https://github.com/smashsus">
+  <img src="https://img.shields.io/badge/GitHub-smashsus-181717?style=flat-square&logo=github" />
+</a>
+<a href="https://instagram.com/bearbium">
+  <img src="https://img.shields.io/badge/Instagram-bearbium-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Discord-8dpc-5865F2?style=flat-square&logo=discord&logoColor=white" />
 
 </div>
 
 ---
 
-<div align="center">
+## About
 
-*Curiosity, translated into code.*
+I'm interested in how things work, from software and operating systems to science and the mechanisms behind everyday technology.
+
+I spend my time building small projects, experimenting with tools, exploring unfamiliar concepts and occasionally taking ideas further than they probably needed to go.
+
+This profile is a collection of things I've built, explored or decided to work on.
+
+## Interests
+
+- Software development and systems
+- Android and lightweight software
+- Automation and tooling
+- Physics, space and engineering
+- Computer science and computational ideas
+- Experimentation and open source
+
+
+## Projects
+
+### [Agent Studio](https://github.com/smashsus/agent-studio)
+
+A native Android AI agent workspace built around autonomous task execution, custom model endpoints, on-device tools, and persistent memory.
+
+### [AudioSentinel](https://github.com/smashsus/audiosentinel)
+
+An audio analysis project exploring the detection of AI-generated audio using entropy-based features and machine learning classification.
+
+---
+
+[Explore all repositories](https://github.com/smashsus?tab=repositories)
+
+---
+
+## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,rust,git,github,linux,android&perline=8" />
+</p>
+
+<p align="center">
+  <sub>Tools and technologies I work with, explore or experiment with.</sub>
+</p>
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/smashsus">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/bearbium">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-8dpc-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+</p>
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=smashsus&bg_color=00000000&color=808080&line=808080&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=smashsus&style=flat-square&color=grey&label=Profile+Views" />
+</p>
 
 </div>
