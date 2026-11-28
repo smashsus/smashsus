@@ -1,15 +1,20 @@
 
+
 <div align="center">
 
-# Light
+  <a href="https://github.com/smashsus">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Light;Building+Software+%26+Experiments;Exploring+Systems+%26+Technology;Turning+Ideas+Into+Projects" alt="Typing SVG" />
+  </a>
 
-<p>
-  <b>Building things that work.</b>
-</p>
+  <p>
+    <i>Interested in software, engineering, science and understanding how things work.</i>
+  </p>
 
-<p>
-  Software, experiments, systems and ideas.
-</p>
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-00E5FF?style=flat-square&logo=github&logoColor=black&labelColor=00E5FF" />
+  <img src="https://komarev.com/ghpvc/?username=smashsus&style=flat-square&color=00E5FF&label=VISITORS" />
+
+</div>
+
 
 <a href="https://github.com/smashsus">
   <img src="https://img.shields.io/badge/GitHub-smashsus-181717?style=flat-square&logo=github" />
