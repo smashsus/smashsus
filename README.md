@@ -100,5 +100,9 @@ An audio analysis project exploring the detection of AI-generated audio using en
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=smashsus&style=flat-square&color=grey&label=Profile+Views" />
 </p>
+</div>
 
+<br>
+<div align="center">
+<img src="https://camo.githubusercontent.com/b2552d7d3177ccb6ccac4fa934a125e9dae8a255f939b1b616a3f743bc99e766/68747470733a2f2f6769746875622d726561646d652d73747265616b2d73746174732e6865726f6b756170702e636f6d3f757365723d736d617368737573267468656d653d7472616e73706172656e7426686964655f626f726465723d74727565" width=60%>
 </div>
